@@ -3,6 +3,18 @@
 # Generated from DBLP export; citekeys: venue:year:firstauthor:firstword
 # ============================================================================
 
+@inproceedings{icpm:2027:kabierski:efficient,
+  author   = {Kabierski, Martin and Kloss, Jessica and Weidlich, Matthias and {van der Aa}, Han},
+  title    = {Efficient Approximation of Alignments based on Indexed Proxy-Behavior},
+  booktitle= {International Conference on Process Mining (ICPM)},
+  year     = {2027},
+  publisher= {{ACM}},
+  pdf      = {icpm-2027-kabierski-efficient.pdf},
+  abstract = {Conformance checking detects deviations between recorded process executions and a process model. Alignments are a widely used means for this, as they pair each recorded trace with the most similar execution sequence allowed by the model. However, computing optimal alignments takes exponential time, which renders it intractable for many real-world scenarios. Approximation techniques address this by trading accuracy for efficiency. A prominent class of such techniques relies on proxy traces, i.e., a finite sample of the model's behavior, and aligns each trace with the proxy trace of smallest edit distance. Yet, existing proxy-based approaches either compare each trace against all proxy traces, or speed up this search by assuming that traces and proxy traces share long prefixes, which cannot be expected to hold for real-world processes. We address this issue by indexing proxy traces based on their n-grams using an Interleaved Bloom Filter. For a given trace, the index yields a lower bound on its edit distance to entire groups of proxy traces, enabling efficient iteration and pruning of proxy traces. As the proxy traces can be generated independently of an event log, the index is built once per model and can be reused across analyses. Our experiments with four real-world event logs show that the approach is up to two orders of magnitude faster than search-based optimal alignment construction, and faster than existing proxy-based approaches on all but the structurally simplest log, at equal or lower approximation error. Moreover, its runtime is largely independent of trace length, avoiding the exponential blow-up typically associated with long trace variants.},
+  bibtex_show={true},
+  category = {conference}
+}
+
 @inproceedings{hicss:2027:kirchdorfer:inverse,
   author   = {Kirchdorfer, Lukas and {van der Aa}, Han and Kampik, Timotheus and Stuckenschmidt, Heiner},
   title    = {Inverse Reinforcement Learning for Resource Preference Modeling in Business Processes},
